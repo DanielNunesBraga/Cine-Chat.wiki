@@ -1,4 +1,4 @@
-### Pretende-se uma plataforma web para utilizadores que permita:
+## Pretende-se uma plataforma web para utilizadores que permita:
 
 1. Que estes se autentiquem no sistema (Através de registo, facebook, google+);
 Necessário Login para aceder às listas de filmes e poder entrar em canais de chat criados por utilizadores; 
@@ -51,3 +51,21 @@ Um utilizador pode notificar o administrador que outro utilizador se encontra co
 
 4. Se for possível, se existir um filme de interesse comum entre utilizadores e for criado um canal de chat para esse filme, se o canal for público, os utilizadores recebem um aviso da existência desse canal. No caso de canal privado, o utilizador administrador do canal recebe sugestões de utilizadores que gostem do mesmo filme para o qual o canal que foi criado. 
 
+## Funcionalidades
+
+### Catalogo Online de Filmes:
+   ** Sub-funcionalidades**
+
+   - Registar filmes na base de dados
+   - Editar informação dos filmes
+   - Criar “a minha” lista de filmes
+	
+### Chat Online:
+    **Sub-funcionalidades	**
+
+  -  Pesquisar chat (publico/privado)
+  -  Criar chat (publico/privado)
+  -  Entrar num chat (publico/privado)
+  -  Enviar imagens
+  -  Enviar emotions
+  -  Convidar utilizador para chat (publico/privado)
