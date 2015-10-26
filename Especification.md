@@ -61,7 +61,7 @@ Um utilizador pode notificar o administrador que outro utilizador se encontra co
    - Criar “a minha” lista de filmes
 	
 ### Chat Online:
-    **Sub-funcionalidade**
+    **Sub-funcionalidades**
 
   -  Pesquisar chat (publico/privado)
   -  Criar chat (publico/privado)
