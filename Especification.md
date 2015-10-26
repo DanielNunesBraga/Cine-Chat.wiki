@@ -54,14 +54,14 @@ Um utilizador pode notificar o administrador que outro utilizador se encontra co
 ## Funcionalidades
 
 ### Catalogo Online de Filmes:
-   ** Sub-funcionalidades**
+   **Sub-funcionalidades**
 
    - Registar filmes na base de dados
    - Editar informação dos filmes
    - Criar “a minha” lista de filmes
 	
 ### Chat Online:
-    **Sub-funcionalidades	**
+    **Sub-funcionalidade**
 
   -  Pesquisar chat (publico/privado)
   -  Criar chat (publico/privado)
