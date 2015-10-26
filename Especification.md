@@ -69,3 +69,7 @@ Um utilizador pode notificar o administrador que outro utilizador se encontra co
   -  Enviar imagens
   -  Enviar emotions
   -  Convidar utilizador para chat (publico/privado)
+
+![Diagrama de Actividades Login](https://drive.google.com/open?id=0B2Wm-kBLKmexUk0wSWc2NUg4ZXc)
+
+![Diagrama Usecase](https://drive.google.com/open?id=0B2Wm-kBLKmexdDVCN29weE5Obk0)
