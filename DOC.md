@@ -1,0 +1,1 @@
+## Decomentação (manual de Uso/como funciona)
