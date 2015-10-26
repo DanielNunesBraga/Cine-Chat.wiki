@@ -15,20 +15,21 @@ O utilizador pode recomendar o filme a outro utilizador;
 Dos filmes guardados em listas de utilizadores, pode se dar uma classificação (likes/unlikes);
 Poder verificar as estatísticas dos filmes mais escolhidos;
 
+
 3. Esteja disponível um chat para que os vários utilizadores possam conversar:
 
 Este chat vai estar dividido em vários géneros de filmes, deverá ser semelhante a:
 - Geral:
-Aventura;
-Comédia;
-Ação;
-Terror (maiores de 16 anos);
-Animação;
-Drama;
-Crime (maiores de 16 anos);
-Desporto;
-XXX (Utilizadores autenticados e maiores de 18);
-etc.
+  Aventura;
+  Comédia;
+  Ação;
+  Terror (maiores de 16 anos);
+  Animação;
+  Drama;
+  Crime (maiores de 16 anos);
+  Desporto;
+  XXX (Utilizadores autenticados e maiores de 18);
+  etc.
 
 Dentro destas categorias o utilizador pode criar outros canais relacionados com os filmes 	desse género;
 Os canais criados pelos utilizadores podem ser privados ou públicos;
@@ -48,5 +49,5 @@ Dentro de um canal, o utilizador pode enviar mensagem privada a outro;
 Um utilizador pode notificar o administrador que outro utilizador se encontra com uma atitude incorreta;
 É permitido a utilização de emoticons;
 
-4. Se for possível, se existir um filme de interesse comum entre utilizadores e for criado um canal de chat para esse filme, se o canal for público, os utilizadores recebem um aviso da existência desse canal. No caso de canal privado, o utilizador administrador do canal recebe sugestões de utilizadores que gostem do mesmo filme para o qual o canal que foi criado. 
+4.Se for possível, se existir um filme de interesse comum entre utilizadores e for criado um canal de chat para esse filme, se o canal for público, os utilizadores recebem um aviso da existência desse canal. No caso de canal privado, o utilizador administrador do canal recebe sugestões de utilizadores que gostem do mesmo filme para o qual o canal que foi criado. 
 
