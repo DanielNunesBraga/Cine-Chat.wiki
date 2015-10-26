@@ -49,6 +49,8 @@ Dentro de um canal, o utilizador pode enviar mensagem privada a outro;
 Um utilizador pode notificar o administrador que outro utilizador se encontra com uma atitude incorreta;
 É permitido a utilização de emoticons;
 
+
+
 4. Se for possível, se existir um filme de interesse comum entre utilizadores e for criado um canal de chat para esse filme, se o canal for público, os utilizadores recebem um aviso da existência desse canal. No caso de canal privado, o utilizador administrador do canal recebe sugestões de utilizadores que gostem do mesmo filme para o qual o canal que foi criado. 
 
 ## Funcionalidades
