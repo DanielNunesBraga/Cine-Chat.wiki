@@ -10,6 +10,6 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 
 **_Daniel Braga[Content]:_** Creação do projecto,(commit , push , add ) do projeto para a cloud,testes de ligação entre desktops e github (tarefa: concluida) 
 
-_**Resumo de trabalho de grupo : **_
+## Resumo de trabalho de grupo :
 
   Conseguimos montar e dar por concluida a cloud , e todo o que está relacionado com o github(ex: todos conseguimos adicionar alterar e apagar ficheiros e todos conseguimos ver o que foi feito pelo outro .),podemos tambem dizer que concluimos as wireframes,tambem acabámos a BD mas esta ainda está para sofrer testes e neste momento estamos prontos para programar. :)  
