@@ -1,4 +1,4 @@
-**## Aula 37 e 38 :**
+## Aula 37 e 38 :
 
 _**Trabalho realizado hoje por pessoa :**_
 
