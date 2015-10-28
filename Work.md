@@ -1,1 +1,15 @@
-# AInda por COmeçar
+**## Aula 37 e 38 :**
+
+_**Trabalho realizado hoje por pessoa :**_
+
+_**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anteriormente realizado( tarefa : concluida [Sujeita a alterações] )
+
+_Paulo Pereira[UI]:_ Finalização das wireframes,ligação ao novo projecto [desktop/github] github (tarefa :concluida)
+
+_Joao Morgado[BD]: _ Alteração de classes ultimos retoques, estruturação da B.D e de ficheiros sql para gerar esta(tarefa: concluida [Sujeita a alterações <-testes ]).  
+
+_Daniel Braga[Content]:_ Creação do projecto,(commit , push , add ) do projeto para a cloud,testes de ligação entre desktops e github (tarefa: concluida) 
+
+_**Resumo de trabalho de grupo : **_
+
+  Conseguimos montar e dar por concluida a cloud , e todo o que está relacionado com o github(ex: todos conseguimos adicionar alterar e apagar ficheiros e todos conseguimos ver o que foi feito pelo outro .),podemos tambem dizer que concluimos as wireframes,tambem acabámos a BD mas esta ainda está para sofrer testes e neste momento estamos prontos para programar. :)  
