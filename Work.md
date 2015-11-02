@@ -13,3 +13,10 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 ## Resumo de trabalho de grupo :
 
   Conseguimos montar e dar por concluida a cloud , e todo o que está relacionado com o github(ex: todos conseguimos adicionar alterar e apagar ficheiros e todos conseguimos ver o que foi feito pelo outro .),podemos tambem dizer que concluimos as wireframes,tambem acabámos a BD mas esta ainda está para sofrer testes e neste momento estamos prontos para programar. :)  
+
+
+## Aula 39 e 40  
+
+## Resumo de trabalho de grupo :
+
+  Conseguimos acabar a navarbar por completo assim como o layout , tivemos uns imprevistos onde acabámos por sair projodicados, Estamos a começar a fazer todas as paginas para acabar de falar as ligaçoes todas. 
