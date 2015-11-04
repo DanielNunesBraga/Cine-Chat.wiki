@@ -19,4 +19,10 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 
 ## Resumo de trabalho de grupo :
 
-  Conseguimos acabar a navarbar por completo assim como o layout , tivemos uns imprevistos onde acabámos por sair projodicados, Estamos a começar a fazer todas as paginas para acabar de falar as ligaçoes todas. 
+  Conseguimos acabar a navarbar por completo assim como o layout , tivemos uns imprevistos onde acabámos por sair prejudicados, Estamos a começar a fazer todas as paginas para acabar de falar as ligaçoes todas. 
+
+## Aula 41 e 42  
+
+## Resumo de trabalho de grupo :
+
+  Conseguimos acabar diversas paginas (layouts) , Realização de paginas login e regist e adiçao de datas ,Estudo sobre a realização do chat, estrutura de classes "models" do sistema, gerar base de dados e testes com autenticação.
