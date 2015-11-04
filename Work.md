@@ -25,4 +25,4 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 
 ## Resumo de trabalho de grupo :
 
-  Conseguimos acabar diversas paginas (layouts) , Realização de paginas login e regist e adiçao de datas ,Estudo sobre a realização do chat, estrutura de classes "models" do sistema, gerar base de dados e testes com autenticação.
+  Conseguimos acabar diversas paginas (layouts) , Realização de paginas login e regist e adiçao de datas ,Estudo sobre a realização do chat e classificação de filmes, estrutura de classes "models" do sistema, gerar base de dados e testes com autenticação.
