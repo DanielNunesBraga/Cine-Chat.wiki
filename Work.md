@@ -26,3 +26,9 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 ## Resumo de trabalho de grupo :
 
   Conseguimos acabar diversas paginas (layouts) , Realização de paginas login e regist e adiçao de datas ,Estudo sobre a realização do chat e classificação de filmes, estrutura de classes "models" do sistema, gerar base de dados e testes com autenticação.
+
+## Aula 43 e 44
+
+## Resumo de trabalho de grupo :
+
+  Criação de um novo repositorio para juntar os layouts trabalhados com a base de dados finalizada na aula anterior, Autenticação e Validaçoes feitas , Estudo sobre Json para recolher informaçao do IMDB , avanço no sistema de armazenamento de filtros ,realização de problemas com a Compatibilidade com VisualStudio 2013  (de 2015 para 2013), criaçao da pagina Mylist. 
