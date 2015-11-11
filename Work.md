@@ -32,3 +32,9 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 ## Resumo de trabalho de grupo :
 
   Criação de um novo repositorio para juntar os layouts trabalhados com a base de dados finalizada na aula anterior, Autenticação e Validaçoes feitas , Estudo sobre Json para recolher informaçao do IMDB , avanço no sistema de armazenamento de filtros ,realização de problemas com a Compatibilidade com VisualStudio 2013  (de 2015 para 2013), criaçao da pagina Mylist. 
+
+## Aula 45 e 46
+
+## Resumo de trabalho de grupo :
+
+  Conclusão da interface do Chat e testes à mesma  , assim como as paginas em falta (Movie details , entre outras) , inicio da realização do "Rest" e estudo sobre o mesmo , Realização do sistema de posts , inicio de ligação do chat à database, Resulução de alguns bugs com githubs e commits.
