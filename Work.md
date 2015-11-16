@@ -38,3 +38,9 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 ## Resumo de trabalho de grupo :
 
   Conclusão da interface do Chat e testes à mesma  , assim como as paginas em falta (Movie details , entre outras) , inicio da realização do "Rest" e estudo sobre o mesmo , Realização do sistema de posts , inicio de ligação do chat à database, Resulução de alguns bugs com githubs e commits.
+
+## Aula 47 e 48
+
+## Resumo de trabalho de grupo :
+
+  Rest cliente concluido , proteçoes de chat(pass, login , log out etc...), Details Movies , Movie list, My list , tudo actulizado e oparacional. 
