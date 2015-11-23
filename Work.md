@@ -44,3 +44,14 @@ _**Antonio Gonçalves[RP]:**_ Redefinição e reflexao sobre o planeamento anter
 ## Resumo de trabalho de grupo :
 
   Rest cliente concluido , proteçoes de chat(pass, login , log out etc...), Details Movies , Movie list, My list , tudo actulizado e oparacional. 
+
+## Aula 49 e 50
+
+## Resumo de trabalho de grupo :
+
+aula teorica de css , e estudo sobre este , finalização da resuloçao de alguns bugs.
+## Aula 51 e 52
+
+## Resumo de trabalho de grupo :
+
+Aplicação de css em todo o website assim como continuaçao decorreção de  erros mais avançados e premonorizados.
